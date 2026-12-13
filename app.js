@@ -180,18 +180,18 @@
     var finalHTML = body.innerHTML;
     if (calm) return; // the static, finished run is already in the markup
     var stages = [
-      ['understand ', 'users · compliance · budget   '],
-      ['architect  ', 'infra as code · security in  '],
-      ['build      ', 'agents implement + test      '],
-      ['harden     ', 'review · docs · handoff      ']
+      ['understand ', 'workflows · constraints · risk'],
+      ['architect  ', 'review gates · infra as code'],
+      ['build      ', 'agents implement + test'],
+      ['harden     ', 'review · enable · hand off']
     ];
-    var cmd = 'pipeline run --mode ai-first';
+    var cmd = 'engage --mode ai-first';
     var frames = ['⠋', '⠙', '⠹', '⠸', '⠼', '⠴', '⠦', '⠧', '⠇', '⠏'];
     var timers = [], started = false;
 
     function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
     function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
-    function prompt() { return '<span class="p">~/engagement</span> <span class="k">$</span> '; }
+    function prompt() { return '<span class="p">~/your-org</span> <span class="k">$</span> '; }
 
     function run() {
       timers.forEach(clearTimeout); timers = [];
@@ -208,12 +208,12 @@
       }
       function stage(i) {
         if (i === stages.length) {
-          done.push('<span class="g">✓ shipped. and it holds.</span>');
-          render('<span class="p">~/engagement</span> <span class="k">$</span> <span class="cursor"></span>');
+          done.push('<span class="g">✓ handed off. your team runs it.</span>');
+          render('<span class="p">~/your-org</span> <span class="k">$</span> <span class="cursor"></span>');
           btn.hidden = false;
           return;
         }
-        var s = [stages[i][0], stages[i][1].trim().padEnd(28)], ticks = 0, n = 10 + Math.floor(Math.random() * 8);
+        var s = [stages[i][0], stages[i][1].trim().padEnd(30)], ticks = 0, n = 10 + Math.floor(Math.random() * 8);
         (function tick() {
           spin = (spin + 1) % frames.length;
           render('<span class="m">▸ ' + s[0] + '</span> ' + s[1] + '  <span class="run">' + frames[spin] + '</span>');
@@ -254,6 +254,9 @@
           panels[j].hidden = !on;
         });
         if (focus) list[i].focus();
+        // keep the selected tab visible when the tab row scrolls (narrow screens)
+        var bar = list[i].parentNode, b = bar.getBoundingClientRect(), r = list[i].getBoundingClientRect();
+        if (r.left < b.left || r.right > b.right) bar.scrollLeft += r.left - b.left - 4;
       }
       list.forEach(function (t, i) {
         t.addEventListener('click', function () { select(i, false); });
@@ -267,6 +270,11 @@
         });
       });
       select(0, false);
+      // links elsewhere on the page (the hero practice strip) can open a tab
+      $$('[data-open-tab]').forEach(function (a) {
+        var i = list.indexOf(document.getElementById(a.getAttribute('data-open-tab')));
+        if (i > -1) a.addEventListener('click', function () { select(i, false); });
+      });
     });
   }
 
@@ -317,7 +325,7 @@
     else { inView = true; schedule(); }
   }
 
-  /* ---------- scroll reveal, counters, spotlight, active nav ---------- */
+  /* ---------- scroll reveal, spotlight, active nav ---------- */
   function reveal() {
     var els = $$('.reveal');
     if (calm || !io) { els.forEach(function (e) { e.classList.add('in'); }); return; }
@@ -330,24 +338,6 @@
         ob.unobserve(e.target);
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    els.forEach(function (e) { ob.observe(e); });
-  }
-
-  function counters() {
-    if (calm || !io) return;
-    var els = $$('[data-count]');
-    var ob = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        ob.unobserve(e.target);
-        var el = e.target, to = +el.getAttribute('data-count'), start = performance.now(), dur = 1200;
-        (function f(now) {
-          var k = Math.min(1, (now - start) / dur);
-          el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3)));
-          if (k < 1) requestAnimationFrame(f);
-        })(start);
-      });
-    }, { threshold: 0.6 });
     els.forEach(function (e) { ob.observe(e); });
   }
 
@@ -384,7 +374,6 @@
   tabs();
   pipeline();
   reveal();
-  counters();
   spotlight();
   activeNav();
 })();
