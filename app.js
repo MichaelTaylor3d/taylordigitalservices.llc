@@ -325,6 +325,21 @@
     else { inView = true; schedule(); }
   }
 
+  /* ---------- method: the redacted middle stays redacted ---------- */
+  function declassify() {
+    var fig = $('#redact');
+    if (!fig) return;
+    var btn = $('.declass', fig), msg = $('#declass-msg');
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') !== 'true';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? 'Access denied: clearance required' : 'Request declassification';
+      msg.hidden = !open;
+      fig.classList.remove('denied');
+      if (open && !calm) { void fig.offsetWidth; fig.classList.add('denied'); }
+    });
+  }
+
   /* ---------- scroll reveal, spotlight, active nav ---------- */
   function reveal() {
     var els = $$('.reveal');
@@ -342,7 +357,7 @@
   }
 
   function spotlight() {
-    $$('.wcard').forEach(function (c) {
+    $$('.wcard, .pcard').forEach(function (c) {
       c.addEventListener('pointermove', function (e) {
         var r = c.getBoundingClientRect();
         c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
@@ -373,6 +388,7 @@
   terminal();
   tabs();
   pipeline();
+  declassify();
   reveal();
   spotlight();
   activeNav();
