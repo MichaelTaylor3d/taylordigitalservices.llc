@@ -207,7 +207,6 @@
 </section>
 
 <section id="approach" class="method" aria-labelledby="method-title">
-  <!-- TODO(owner): add specific approaches -->
   <div class="wrap">
     <p class="kicker"><span>02</span>How I build with AI</p>
     <h2 id="method-title" class="reveal">AI that ships software you can prove, not software you have to hope about.</h2>
@@ -337,6 +336,38 @@
       <li><span class="own-k">delivery</span><strong>Delivery cadence</strong><span>A predictable rhythm from intent to production, and the measures behind it.</span></li>
       <li><span class="own-k">ai-first</span><strong>AI-first transformation</strong><span>Moving how the whole organization builds, with discipline intact.</span></li>
     </ul>
+
+
+    <div class="team reveal" id="team">
+      <h3 class="own-title">How I build your engineering team</h3>
+      <p class="team-lead">Not all engineering work is the same. A <strong>hard problem</strong> has a wide effect and is expensive to reverse; a <strong>soft problem</strong> stays in one place and is cheap to fix. I build teams so that each kind of work reaches the people whose experience fits it.</p>
+
+      <div class="fitgrid" role="table" aria-label="Match the owner to the problem">
+        <div class="fit-h" role="row"><span role="columnheader"></span><span role="columnheader">Soft problem</span><span role="columnheader">Hard problem</span></div>
+        <div class="fit-r" role="row"><span class="fit-l" role="rowheader">Senior owner</span><span class="cell waste" role="cell"><b>Waste</b>Expert time on routine work while hard problems wait. Move it down a tier.</span><span class="cell good" role="cell"><b>Good fit</b>Experience applied where it changes the result most.</span></div>
+        <div class="fit-r" role="row"><span class="fit-l" role="rowheader">Junior owner</span><span class="cell good" role="cell"><b>Good fit</b>Clear work and clear specs: a safe place to learn and grow.</span><span class="cell risk" role="cell"><b>Risk</b>Wide, costly decisions made without the needed experience. Escalate.</span></div>
+      </div>
+
+      <ol class="tiers">
+        <li><span class="tier-k">Tier 1</span><div><strong>Technical leadership: CTO + Deputy CTO</strong><span>Two partners who check each other and cover for each other. They own the hard company problems: architecture, security and data isolation, environments and credentials, the release process, and the delivery forecast.</span></div></li>
+        <li><span class="tier-k">Tier 2</span><div><strong>Product developers: one owner per area</strong><span>Each owns the design of one product area, reviews every change in it, writes clear specs, and mentors a Tier 3 partner.</span></div></li>
+        <li><span class="tier-k">Tier 3</span><div><strong>Support developers</strong><span>Turn clear specs into working code: known bugs, routine features, tests. The entry point for new people, and a path up to Tier 2.</span></div></li>
+        <li class="agent"><span class="tier-k">Agents</span><div><strong>The AI lane</strong><span>Fast on soft problems: research, pattern code, tests, draft PRs. They write options for hard problems but never decide one, and never merge. A person reviews every change.</span></div></li>
+      </ol>
+
+      <div class="rules">
+        <div><h4>Work in pairs</h4><p>No one owns work alone. CTO with Deputy, each area owner with a Tier 3 partner. When someone has a bad week, velocity holds.</p></div>
+        <div><h4>Stay in your tier</h4><p>Escalate what is too hard, hand down what is too routine. Switching tiers wastes expert time and drops attention to detail.</p></div>
+        <div><h4>Escalation is normal</h4><p>Crossing areas, touching sign-in, customer data, payments or migrations: it goes up. That is how hard problems find their owner.</p></div>
+      </div>
+
+      <ol class="stages">
+        <li><span>Stage 1</span><strong>Foundation</strong>Name the CTO and Deputy. Architecture rules, security rules, release path, backlog and estimates.</li>
+        <li><span>Stage 2</span><strong>Ownership</strong>One owner per product area, paired with Tier 3, with a runbook for every service.</li>
+        <li><span>Stage 3</span><strong>Capacity</strong>Add pairs and agents only when owners have time to spec and review. Volume is safe only on top of stages 1 and 2.</li>
+      </ol>
+      <p class="team-foot">As your fractional CTO, I fill the Tier 1 seat from day one, then hire or promote into it so the structure stands without me. <a href="mailto:michael@taylordigitalservices.llc?subject=Engineering%20team%20guide">Ask for the full 14-page guide &rarr;</a></p>
+    </div>
 
     <div class="cto-detail">
       <div class="reveal">

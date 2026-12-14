@@ -365,3 +365,33 @@ footer a{color:var(--muted)}
 .pcard .shot{display:block;margin:0 -28px 8px;border-bottom:1px solid var(--line,rgba(255,255,255,.1));overflow:hidden;aspect-ratio:2/1}
 .pcard .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s ease}
 .pcard .shot:hover img{transform:scale(1.03)}
+/* engineering team approach (CTO section) */
+.team{margin-top:56px;padding-top:40px;border-top:1px solid var(--line)}
+.team-lead{color:var(--muted);max-width:720px;margin:8px 0 28px}
+.team-lead strong{color:var(--text)}
+.fitgrid{display:grid;gap:8px;max-width:760px;margin-bottom:36px}
+.fitgrid .fit-h,.fitgrid .fit-r{display:grid;grid-template-columns:120px 1fr 1fr;gap:8px}
+.fit-h span{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);padding:0 4px}
+.fit-l{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);align-self:center}
+.fitgrid .cell{font-family:inherit;text-transform:none;letter-spacing:normal;border-radius:10px;padding:14px 16px;font-size:14.5px;color:var(--muted);border:1px solid var(--line);background:var(--bg2)}
+.cell b{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.cell.good{border-color:rgba(74,222,128,.35);background:rgba(74,222,128,.06)}.cell.good b{color:#4ade80}
+.cell.waste{border-color:rgba(250,204,21,.35);background:rgba(250,204,21,.06)}.cell.waste b{color:#facc15}
+.cell.risk{border-color:rgba(248,113,113,.4);background:rgba(248,113,113,.07)}.cell.risk b{color:#f87171}
+.tiers{list-style:none;padding:0;margin:0 0 36px;display:grid;gap:10px}
+.tiers li{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:start;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.tiers li strong{display:block;color:var(--text);margin-bottom:4px}
+.tiers li div span{color:var(--muted);font-size:15px}
+.tier-k{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);padding-top:2px}
+.tiers li.agent{border-style:dashed}.tiers li.agent .tier-k{color:#a78bfa}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:36px}
+.rules h4{font-size:16px;color:var(--text);margin-bottom:6px}
+.rules p{color:var(--muted);font-size:15px}
+.stages{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;counter-reset:st}
+.stages li{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px 20px;color:var(--muted);font-size:14.5px}
+.stages li span{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.stages li strong{display:block;color:var(--text);font-size:17px;margin:2px 0 6px}
+.stages li:not(:last-child)::after{content:"\2192";position:absolute;right:-10px;top:50%;transform:translate(50%,-50%);color:var(--accent);z-index:1}
+.team-foot{color:var(--muted);max-width:760px}
+.team-foot a{color:var(--accent);white-space:nowrap}
+@media (max-width:760px){.fitgrid .fit-h,.fitgrid .fit-r{grid-template-columns:84px 1fr 1fr}.rules,.stages{grid-template-columns:1fr}.stages li::after{display:none}.tiers li{grid-template-columns:1fr;gap:6px}}
