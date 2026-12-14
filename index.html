@@ -39,23 +39,22 @@
       <span class="brand-name">Taylor Digital Services</span>
     </a>
     <nav aria-label="Primary">
-      <a href="#services">Services</a><a href="#approach">Approach</a><a href="#engagements">Engagements</a><a href="#leadership">Leadership</a><a href="#portfolio">Portfolio</a><a href="#contact" class="nav-cta">Contact</a>
+      <a href="./">Overview</a><a href="services.html">Services</a><a href="leadership.html">Leadership</a><a href="method.html">Method</a><a href="work.html">Work</a><a href="#contact" class="nav-cta">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-
 <section class="hero" aria-labelledby="hero-title">
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Taylor Digital Services, LLC · Fractional CTO</p>
       <h1 id="hero-title">A CTO who builds teams that build <span class="grad">AI-first.</span></h1>
-      <p class="lede">Twenty-one years of building software, the last several leading engineering as a CTO and co-founder. I build engineering teams where AI agents carry the routine work, senior people own the hard decisions, and everyone grows. Servant leadership, a culture of mentorship, and the review, security, and architecture discipline that keeps production systems standing.</p>
+      <p class="lede">Fractional CTO with twenty-one years of hands-on engineering. I build teams where AI does the routine work, senior people own the hard decisions, and everyone grows.</p>
       <div class="ctas">
         <a class="btn primary" href="#contact">Book an intro conversation <span aria-hidden="true">→</span></a>
-        <a class="btn ghost" href="#leadership">How I lead</a>
+        <a class="btn ghost" href="#deeper">Explore in depth</a>
       </div>
     </div>
 
@@ -74,451 +73,65 @@
       <button class="term-rerun" type="button" hidden>Replay run</button>
     </figure>
   </div>
+</section>
 
+<section class="proofbar" aria-label="Track record">
   <div class="wrap">
-    <ul class="stats" aria-label="Practices">
-      <li class="stat"><a href="#services" data-open-tab="tab-ai"><span class="st-k">01 · flagship</span><span class="st-v">AI-First Transformation</span></a></li>
-      <li class="stat"><a href="#services" data-open-tab="tab-arch"><span class="st-k">02</span><span class="st-v">System Architecture</span></a></li>
-      <li class="stat"><a href="#services" data-open-tab="tab-cloud"><span class="st-k">03</span><span class="st-v">Cloud Infrastructure</span></a></li>
-      <li class="stat"><a href="#engagements"><span class="st-k">every engagement</span><span class="st-v">Principal-led</span></a></li>
+    <ul class="pb">
+      <li><b>21+ yrs</b><span>hands-on engineering</span></li>
+      <li><b>World Bank</b><span>adopted the climate registry I architected</span></li>
+      <li><b>$1M+</b><span>year-one revenue, GPU cloud I co-founded</span></li>
+      <li><b>985</b><span>requirements proved by passing tests</span></li>
     </ul>
   </div>
 </section>
 
-<section id="services" aria-labelledby="services-title">
+<section id="offers" aria-labelledby="offers-title">
   <div class="wrap">
-    <p class="kicker"><span>01</span>Services</p>
-    <h2 id="services-title" class="reveal">Three practices. One standard: it ships, and it holds.</h2>
-    <p class="intro reveal">What each practice solves, what you walk away with, and what tends to change once it is in place.</p>
-
-    <div class="svc reveal" data-tabs>
-      <div class="svc-tabs" role="tablist" aria-label="Practices">
-        <button role="tab" id="tab-ai" aria-controls="panel-ai" aria-selected="true"><span class="n">01</span>AI-First Transformation</button>
-        <button role="tab" id="tab-arch" aria-controls="panel-arch" aria-selected="false" tabindex="-1"><span class="n">02</span>System Architecture</button>
-        <button role="tab" id="tab-cloud" aria-controls="panel-cloud" aria-selected="false" tabindex="-1"><span class="n">03</span>Cloud Infrastructure</button>
-      </div>
-
-      <div class="svc-panels">
-        <article class="panel" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" tabindex="0">
-          <div class="panel-copy">
-            <p class="flag">Flagship practice</p>
-            <h3>AI-First Company Transformation</h3>
-            <p>Move your engineering organization, and the way it delivers, to AI-native ways of working without giving up review, security, or ownership.</p>
-            <p class="basis">Grounded in practice: the principal led an AI-first engineering transformation as a CTO and runs AI-native development pipelines day to day.</p>
-          </div>
-          <pre class="spec" aria-hidden="true"><span class="c"># transformation.yaml</span>
-<span class="k">practice</span>: <span class="s">ai-first-transformation</span>
-<span class="k">assess</span>: [<span class="s">workflows</span>, <span class="s">pipelines</span>, <span class="s">risk</span>]
-<span class="k">pilot</span>:
-  <span class="k">agents</span>: <span class="s">plan → implement → test</span>
-  <span class="k">gates</span>:
-    - <span class="s">human-review</span>
-    - <span class="s">security-scan</span>
-    - <span class="s">ci</span>
-<span class="k">automate</span>: [<span class="s">build</span>, <span class="s">test</span>, <span class="s">release</span>]
-<span class="k">enable</span>: [<span class="s">workshops</span>, <span class="s">pairing</span>, <span class="s">playbooks</span>]
-<span class="k">measure</span>: <span class="s">delivery-cycle</span>  <span class="c"># before → after</span></pre>
-          <div class="panel-detail">
-            <div>
-              <h4>Problems it solves</h4>
-              <ul class="dash"><li>AI tools adopted ad hoc, with no shared practice or guardrails</li><li>No clear view of where AI helps delivery and where it adds risk</li><li>Release pipelines still gated by manual, repetitive steps</li><li>Teams unsure how to review and trust AI-generated code</li></ul>
-            </div>
-            <div>
-              <h4>What the engagement delivers</h4>
-              <ul class="ticks"><li>Assessment of current workflows, tooling, and delivery pipeline</li><li>An AI-first roadmap, prioritized by impact and risk</li><li>LLM-assisted development and agent pipelines with review and security gates</li><li>Automated build, test, and release pipelines</li><li>Team enablement: workshops, pairing, and playbooks</li><li>A delivery-cycle baseline and the measures to track impact</li></ul>
-            </div>
-            <div>
-              <h4>Typical outcomes</h4>
-              <ul class="arrow"><li>A shorter path from specification to tested, reviewed code</li><li>AI use that is consistent, governed, and auditable</li><li>Teams that own and extend the pipeline themselves</li><li>A measured view of what changed, not anecdotes</li></ul>
-            </div>
-          </div>
-        </article>
-
-        <article class="panel" role="tabpanel" id="panel-arch" aria-labelledby="tab-arch" tabindex="0">
-          <div class="panel-copy">
-            <h3>System Architecture</h3>
-            <p>Designs that survive growth, audits, and failure, and independent reviews that show where yours will not.</p>
-          </div>
-          <pre class="spec" aria-hidden="true"><span class="c"># practice.yaml</span>
-<span class="k">practice</span>: <span class="s">system-architecture</span>
-<span class="k">survives</span>: [<span class="s">growth</span>, <span class="s">audits</span>, <span class="s">failure</span>]
-<span class="k">topologies</span>:
-  - <span class="s">distributed</span>
-  - <span class="s">decentralized</span>
-<span class="k">design</span>:
-  - <span class="s">protocols</span>
-  - <span class="s">smart-contracts</span>
-<span class="k">threat_model</span>: <span class="s">required</span>
-<span class="k">review</span>: <span class="s">due-diligence</span></pre>
-          <div class="panel-detail">
-            <div>
-              <h4>Problems it solves</h4>
-              <ul class="dash"><li>Systems that strain as load, data, and teams grow</li><li>An investment, acquisition, or rebuild that needs an independent technical read</li><li>Distributed or decentralized designs where consistency and trust are hard</li><li>Protocols and smart contracts where a flaw is costly and permanent</li></ul>
-            </div>
-            <div>
-              <h4>What the engagement delivers</h4>
-              <ul class="ticks"><li>Architecture review with prioritized findings</li><li>Technical due diligence report</li><li>Target architecture and written decision records</li><li>Protocol and smart-contract architecture</li><li>Failure-mode and security analysis</li></ul>
-            </div>
-            <div>
-              <h4>Typical outcomes</h4>
-              <ul class="arrow"><li>Decisions made on written trade-offs, not instinct</li><li>Failure modes designed for rather than discovered in production</li><li>Risk surfaced before it is committed to code or contract</li></ul>
-            </div>
-          </div>
-        </article>
-
-        <article class="panel" role="tabpanel" id="panel-cloud" aria-labelledby="tab-cloud" tabindex="0">
-          <div class="panel-copy">
-            <h3>Cloud Infrastructure</h3>
-            <p>Secure, automated, and cost-aware infrastructure, defined in code from the first commit.</p>
-          </div>
-          <pre class="spec" aria-hidden="true"><span class="c"># main.tf</span>
-<span class="k">module</span> <span class="s">"platform"</span> {
-  <span class="k">provider</span> = <span class="s">"aws"</span>
-  <span class="k">iac</span>      = <span class="s">"terraform"</span>
-  <span class="k">compute</span>  = [
-    <span class="s">"serverless"</span>,
-    <span class="s">"containers"</span>,
-    <span class="s">"gpu"</span>,
-  ]
-  <span class="k">security</span> = <span class="s">"hardened"</span>
-  <span class="k">devops</span>   = <span class="s">"automated"</span>
-  <span class="k">cost</span>     = <span class="s">"aware"</span>
-}</pre>
-          <div class="panel-detail">
-            <div>
-              <h4>Problems it solves</h4>
-              <ul class="dash"><li>Hand-built environments nobody can reproduce</li><li>Slow, manual deployments</li><li>Security posture unknown until an audit asks</li><li>GPU and ML workloads that do not fit the existing platform</li></ul>
-            </div>
-            <div>
-              <h4>What the engagement delivers</h4>
-              <ul class="ticks"><li>AWS architecture designed for your workloads</li><li>Terraform modules for every environment</li><li>Serverless, container, and GPU compute platforms</li><li>Security hardening review and remediation</li><li>CI/CD and DevOps automation, with runbooks</li></ul>
-            </div>
-            <div>
-              <h4>Typical outcomes</h4>
-              <ul class="arrow"><li>Environments reproducible from code</li><li>Fewer manual steps between commit and production</li><li>Security and cost that are visible and owned</li></ul>
-            </div>
-          </div>
-        </article>
-      </div>
+    <h2 id="offers-title" class="reveal">Three ways I help.</h2>
+    <div class="offers reveal">
+      <a class="offer" href="leadership.html"><span class="o-k">Leadership</span><strong>Fractional CTO</strong><span class="o-d">Senior technical direction without a full-time hire.</span><span class="o-p">$100/hr &middot; 10&ndash;30 hrs/week</span></a>
+      <a class="offer" href="services.html#engagements"><span class="o-k">Advisory</span><strong>AI Readiness Sprint</strong><span class="o-d">Where AI fits, what it takes, and what to do first.</span><span class="o-p">$4,800 fixed &middot; 2 weeks</span></a>
+      <a class="offer" href="services.html"><span class="o-k">Delivery</span><strong>Build it right</strong><span class="o-d">Systems, platforms, and AI pipelines, handed off tested.</span><span class="o-p">Fixed quote or $100/hr</span></a>
     </div>
-
-    <p class="also reveal"><span class="also-k">Supporting capability</span> Web, mobile, and desktop application development (React, Next.js, React Native, TypeScript, Node.js, GraphQL, Electron) when an engagement needs it built.</p>
   </div>
 </section>
 
-<section id="approach" class="method" aria-labelledby="method-title">
+<section id="lead-short" aria-labelledby="ls-title">
   <div class="wrap">
-    <p class="kicker"><span>02</span>How I build with AI</p>
-    <h2 id="method-title" class="reveal">AI that ships software you can prove, not software you have to hope about.</h2>
-    <p class="intro reveal">Most teams bolt AI onto the old way of working and get more code, faster, with less certainty about any of it. I build the other way around: a delivery system where AI does most of the work and every result arrives with its evidence attached.</p>
-
-    <div class="method-grid">
-      <figure class="redact reveal" id="redact">
-        <figcaption class="sr-only">Diagram: intent enters on the left and verified, shipped software leaves on the right. The stages in between are deliberately redacted; the method is shared inside an engagement.</figcaption>
-        <div class="redact-head" aria-hidden="true">
-          <span class="lights"><i></i><i></i><i></i></span>
-          <span class="term-title">delivery — method</span>
-          <span class="stamp">classified</span>
-        </div>
-        <div class="redact-flow" aria-hidden="true">
-          <div class="rnode in"><span class="rk">input</span><strong>Intent</strong><span class="rs">what must be true</span></div>
-          <div class="rwire"><i class="rpkt"></i></div>
-          <ol class="rsteps">
-            <li><span class="rbar" style="--w:78%"></span></li>
-            <li><span class="rbar" style="--w:62%"></span></li>
-            <li><span class="rbar" style="--w:88%"></span></li>
-            <li><span class="rbar" style="--w:54%"></span></li>
-            <li><span class="rbar" style="--w:70%"></span></li>
-          </ol>
-          <div class="rwire"><i class="rpkt"></i></div>
-          <div class="rnode out"><span class="rk">output</span><strong>Shipped, proven</strong><span class="rs">with its evidence</span></div>
-        </div>
-        <div class="redact-foot">
-          <button type="button" class="declass" aria-expanded="false" aria-controls="declass-msg">Request declassification</button>
-          <p id="declass-msg" class="declass-msg" hidden>Clearance is granted inside an engagement. <a href="#contact">Start with an intro conversation <span aria-hidden="true">→</span></a></p>
-        </div>
-      </figure>
-
-      <div class="guarantees reveal">
-        <h3>What the discipline guarantees</h3>
-        <ul class="ticks">
-          <li>Every change traces back to a written requirement, and forward to the test that proves it</li>
-          <li>Nothing is called done until it is verified, by something other than the thing that built it</li>
-          <li>Security and architecture decisions always pass through human judgment</li>
-          <li>Decisions are recorded with their reasons, so the system can be audited and handed over</li>
-          <li>Delivery you can measure, not a feeling that things got faster</li>
-        </ul>
-      </div>
-    </div>
-
-    <ul class="principles" aria-label="Principles">
-      <li class="pcard reveal"><span class="pc-n">P1</span><h3>Intent is the source code</h3><p>The written design is the system of record, and code is answerable to it. When the two disagree, that is a defect, even if the software "works." AI is only as good as what it is told is true, so that comes first.</p></li>
-      <li class="pcard reveal"><span class="pc-n">P2</span><h3>Proof, not promises</h3><p>Every behavior that matters has a test that proves it, and every test knows what it proves. "The AI wrote it" is never the evidence; the passing proof is.</p></li>
-      <li class="pcard reveal"><span class="pc-n">P3</span><h3>Separation of powers</h3><p>The work is divided so that nothing grades its own homework: what plans, what builds, what checks, and what approves are kept apart, each matched to the cheapest capability that does its job reliably.</p></li>
-      <li class="pcard reveal"><span class="pc-n">P4</span><h3>Gates that scale with risk</h3><p>Fast checks block every change in seconds. Broader verification runs alongside the work instead of in front of it. The full proof stands between anything and the word "done." Speed and rigor stop being a trade-off.</p></li>
-      <li class="pcard reveal"><span class="pc-n">P5</span><h3>Judgment where it counts</h3><p>AI runs the routine end to end, without waiting on anyone. People are reserved for the calls that deserve them: architecture, security, spend, and anything that cannot be undone.</p></li>
-      <li class="pcard reveal"><span class="pc-n">P6</span><h3>A system that remembers</h3><p>Decisions, reasons, and context are kept where the next person, or the next agent, will find them. Drift between intent and implementation is hunted continuously, so it never compounds into a rewrite.</p></li>
+    <h2 id="ls-title" class="reveal">How I lead.</h2>
+    <ul class="four reveal">
+      <li><b>Servant leadership.</b> I work for the team: clear the path, give the credit.</li>
+      <li><b>A culture of mentorship.</b> No one works alone; everyone is growing someone.</li>
+      <li><b>The right owner for every problem.</b> Hard calls to experience, routine work to people and agents built for it.</li>
+      <li><b>Agents do the work, people own the judgment.</b> Every change reviewed. No agent merges.</li>
     </ul>
-
-    <div class="org-shift reveal">
-      <div>
-        <h3>What changes in your organization</h3>
-        <ul class="arrow">
-          <li>Engineers spend their time on intent and judgment, not on typing</li>
-          <li>Reviews get faster because the evidence arrives with the change</li>
-          <li>AI use becomes a governed, repeatable system instead of personal habits</li>
-          <li>New people, and new agents, become productive from what is written down</li>
-        </ul>
-      </div>
-      <p class="withheld"><span class="also-k">On purpose</span> This page describes what the method achieves, not how it is built. The specific practices, and how to run them on your systems, are shared and installed inside an engagement.</p>
-    </div>
   </div>
 </section>
 
-<section id="engagements" aria-labelledby="engagements-title">
+<section id="built" aria-labelledby="built-title">
   <div class="wrap">
-    <p class="kicker"><span>03</span>Engagements</p>
-    <h2 id="engagements-title" class="reveal">Engage the way your organization needs.</h2>
-    <p class="intro reveal">Clear pricing: fixed fees where the scope is fixed, $100/hr where it isn&rsquo;t. Every engagement starts with a free intro conversation, and many combine more than one model.</p>
-    <div class="work four">
-      <article class="wcard reveal"><p class="tag">Advisory</p><h3>AI Readiness Sprint</h3><p>A two-week, fixed-scope assessment of where AI fits in your product and delivery process, what it will take, and what to do first. You get a written roadmap, an architecture read, and a prioritized backlog.</p><p class="price">$4,800 fixed &middot; 2 weeks</p><p class="fit"><span>Fits when</span> you need an independent read before a significant decision.</p></article>
-      <article class="wcard reveal"><p class="tag">Leadership</p><h3>Fractional technical leadership</h3><p>Ongoing, part-time CTO and architect-level leadership: technical direction, architecture ownership, hiring input, and an AI-first delivery model.</p><p class="price">$100/hr &middot; typically 10&ndash;30 hrs/week</p><p class="fit"><span>Fits when</span> you need senior technical direction without a full-time hire. <a class="more" href="#cto">How I operate as a fractional CTO <span aria-hidden="true">→</span></a></p></article>
-      <article class="wcard reveal"><p class="tag">Delivery</p><h3>Hands-on delivery</h3><p>Principal-led design and build of a defined system, platform, AI agent pipeline, or delivery pipeline, handed off documented and tested.</p><p class="price">Fixed quote after scoping, or $100/hr</p><p class="fit"><span>Fits when</span> the scope is clear and it needs to be built right.</p></article>
-      <article class="wcard reveal"><p class="tag">Enablement</p><h3>Team enablement</h3><p>Workshops, pairing, and playbooks that help your engineers adopt AI-native development and own the pipelines that support it.</p><p class="price">One-day workshop $2,400 fixed &middot; pairing $100/hr</p><p class="fit"><span>Fits when</span> your team will carry the work forward and needs to move AI-first.</p></article>
-    </div>
+    <h2 id="built-title" class="reveal">Live products I built.</h2>
+    <div class="strip reveal"><a href="https://noesisproject.ai" target="_blank" rel="noopener" class="strip-i"><img src="img/portfolio/noesis.jpg" alt="Noesis Project" width="800" height="400" loading="lazy"><span>Noesis Project</span></a><a href="https://dig.net" target="_blank" rel="noopener" class="strip-i"><img src="img/portfolio/dig.jpg" alt="DIG Network" width="800" height="400" loading="lazy"><span>DIG Network</span></a><a href="https://cxch.app" target="_blank" rel="noopener" class="strip-i"><img src="img/portfolio/cxch.jpg" alt="cMojo" width="800" height="400" loading="lazy"><span>cMojo</span></a><a href="https://ghostcoins.app" target="_blank" rel="noopener" class="strip-i"><img src="img/portfolio/ghostcoins.jpg" alt="GhostCoins" width="800" height="400" loading="lazy"><span>GhostCoins</span></a><a href="https://xchannuity.app" target="_blank" rel="noopener" class="strip-i"><img src="img/portfolio/xchannuity.jpg" alt="XCH Annuity" width="800" height="400" loading="lazy"><span>XCH Annuity</span></a><a href="https://xchtip.app" target="_blank" rel="noopener" class="strip-i"><img src="img/portfolio/xchtip.jpg" alt="xchtip.app" width="800" height="400" loading="lazy"><span>xchtip.app</span></a></div>
   </div>
 </section>
 
-<section id="cto" aria-labelledby="cto-title">
-  <!-- TODO(owner): add specific approaches -->
+<section id="deeper" aria-labelledby="deeper-title">
   <div class="wrap">
-    <p class="kicker"><span>04</span>Fractional CTO</p>
-    <h2 id="cto-title" class="reveal">The CTO seat, held by someone who has done the job.</h2>
-    <p class="intro reveal">As a fractional CTO I own the technical side of the business alongside founders and executives: where the technology is going, how it is built, and how safe it is. The goal is an organization that runs AI-first on its own, with a leadership seat ready for a permanent hire when that day comes.</p>
-
-
-    <div class="lead reveal" id="leadership">
-      <blockquote class="lead-quote">“My job is to make the people around me better, then make myself unnecessary.”</blockquote>
-      <h3 class="own-title">How I lead</h3>
-      <div class="pillars">
-        <article>
-          <span class="pk">01 · servant leadership</span>
-          <h4>I work for the team</h4>
-          <p>Leadership is a service role. I clear the path, remove blockers, take responsibility when things go wrong, and make sure the credit lands with the people who did the work. Decisions sit as close to the work as they safely can.</p>
-        </article>
-        <article>
-          <span class="pk">02 · mentorship</span>
-          <h4>Everyone is growing someone</h4>
-          <p>No one works alone. Every role has a partner, every newer engineer has an area owner teaching them, and review is where teaching happens. A senior engineer is measured partly by who they have grown, and there is always a path up from inside.</p>
-        </article>
-        <article>
-          <span class="pk">03 · team design</span>
-          <h4>The right owner for every problem</h4>
-          <p>Hard problems, the ones that are wide and expensive to reverse, go to experienced owners. Routine work goes to the people and agents built for it. Each tier stays focused, and escalation is normal, not failure. <a href="#team">See the model &rarr;</a></p>
-        </article>
-        <article>
-          <span class="pk">04 · AI-first</span>
-          <h4>Agents do the work, people own the judgment</h4>
-          <p>AI agents research, write code and tests, and draft changes. A person reviews every change, and no agent makes a hard decision or merges to production. People are never measured against agent speed: taking time to understand a problem is the job.</p>
-        </article>
-      </div>
-
-      <div class="culture">
-        <h4>The engineering culture I build</h4>
-        <ul>
-          <li><strong>Written decisions.</strong> Trade-offs recorded so they outlive the meeting and the person who made them.</li>
-          <li><strong>Blameless reviews.</strong> When something breaks, we fix the system that allowed it, not the person.</li>
-          <li><strong>Quality is shared.</strong> Tests first, review by the area owner, QA on a real environment. No single person is the gate.</li>
-          <li><strong>Honest commitments.</strong> A sprint commitment is a promise, not a hope, and velocity turns delivery into a forecast.</li>
-          <li><strong>Transparency, not surveillance.</strong> Dashboards give everyone the same view of progress.</li>
-          <li><strong>A sustainable pace.</strong> People have bad weeks. Pairs, runbooks, and a written release path keep the work moving without heroics.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="arc reveal" data-tabs>
-      <div class="arc-tabs" role="tablist" aria-label="The first ninety days and beyond">
-        <button role="tab" id="arc-t1" aria-controls="arc-p1" aria-selected="true"><span class="arc-d">Days 0–30</span><span class="arc-n">Assess</span></button>
-        <button role="tab" id="arc-t2" aria-controls="arc-p2" aria-selected="false" tabindex="-1"><span class="arc-d">Days 31–60</span><span class="arc-n">Set direction</span></button>
-        <button role="tab" id="arc-t3" aria-controls="arc-p3" aria-selected="false" tabindex="-1"><span class="arc-d">Days 61–90</span><span class="arc-n">Build the operating model</span></button>
-        <button role="tab" id="arc-t4" aria-controls="arc-p4" aria-selected="false" tabindex="-1"><span class="arc-d">Day 90+</span><span class="arc-n">Hand off &amp; scale</span></button>
-      </div>
-      <div class="arc-panels">
-        <article class="arc-panel" role="tabpanel" id="arc-p1" aria-labelledby="arc-t1" tabindex="0">
-          <h3><span class="arc-d">Days 0–30</span> Assess</h3>
-          <p>Listen before changing anything. Learn the business goals, the people, the systems, and the way work actually reaches production.</p>
-          <ul class="ticks"><li>Architecture, delivery, and security read of what exists today</li><li>One-to-one conversations with the team and key stakeholders</li><li>A written picture of risks, strengths, and the few things that matter most</li></ul>
-        </article>
-        <article class="arc-panel" role="tabpanel" id="arc-p2" aria-labelledby="arc-t2" tabindex="0">
-          <h3><span class="arc-d">Days 31–60</span> Set direction</h3>
-          <p>Turn the assessment into decisions leadership can stand behind, and that the team can act on without asking twice.</p>
-          <ul class="ticks"><li>A technical strategy tied to business outcomes</li><li>Target architecture and the first written decision records</li><li>A prioritized security roadmap and the hiring bar for what comes next</li></ul>
-        </article>
-        <article class="arc-panel" role="tabpanel" id="arc-p3" aria-labelledby="arc-t3" tabindex="0">
-          <h3><span class="arc-d">Days 61–90</span> Build the operating model</h3>
-          <p>Install the AI-first way of delivering, on real work, with the team rather than around it.</p>
-          <ul class="ticks"><li>AI-first delivery running on a live pilot, with its gates in place</li><li>A delivery cadence and the few measures that show whether it is working</li><li>Engineers pairing on the new model until they lead it</li></ul>
-        </article>
-        <article class="arc-panel" role="tabpanel" id="arc-p4" aria-labelledby="arc-t4" tabindex="0">
-          <h3><span class="arc-d">Day 90+</span> Hand off &amp; scale</h3>
-          <p>Scale what works across teams, grow leaders inside the organization, and step back as they step up.</p>
-          <ul class="ticks"><li>The operating model extended beyond the pilot</li><li>Internal technical leaders mentored into ownership</li><li>A clean handover to a permanent CTO or an internal lead, when you are ready</li></ul>
-        </article>
-      </div>
-    </div>
-
-    <h3 class="own-title reveal">What I own</h3>
-    <ul class="own reveal">
-      <li><span class="own-k">strategy</span><strong>Technical strategy</strong><span>What to build, buy, defer, and retire, in service of the business plan.</span></li>
-      <li><span class="own-k">architecture</span><strong>Architecture decisions</strong><span>Made on written trade-offs, recorded so they outlive the meeting.</span></li>
-      <li><span class="own-k">security</span><strong>Security posture</strong><span>Known, prioritized, and hardened before an audit or incident asks.</span></li>
-      <li><span class="own-k">people</span><strong>Hiring bar</strong><span>Role design, interviewing, and a consistent standard for who joins.</span></li>
-      <li><span class="own-k">delivery</span><strong>Delivery cadence</strong><span>A predictable rhythm from intent to production, and the measures behind it.</span></li>
-      <li><span class="own-k">ai-first</span><strong>AI-first transformation</strong><span>Moving how the whole organization builds, with discipline intact.</span></li>
-    </ul>
-
-
-    <div class="team reveal" id="team">
-      <h3 class="own-title">How I build your engineering team</h3>
-      <p class="team-lead">Not all engineering work is the same. A <strong>hard problem</strong> has a wide effect and is expensive to reverse; a <strong>soft problem</strong> stays in one place and is cheap to fix. I build teams so that each kind of work reaches the people whose experience fits it.</p>
-
-      <div class="fitgrid" role="table" aria-label="Match the owner to the problem">
-        <div class="fit-h" role="row"><span role="columnheader"></span><span role="columnheader">Soft problem</span><span role="columnheader">Hard problem</span></div>
-        <div class="fit-r" role="row"><span class="fit-l" role="rowheader">Senior owner</span><span class="cell waste" role="cell"><b>Waste</b>Expert time on routine work while hard problems wait. Move it down a tier.</span><span class="cell good" role="cell"><b>Good fit</b>Experience applied where it changes the result most.</span></div>
-        <div class="fit-r" role="row"><span class="fit-l" role="rowheader">Junior owner</span><span class="cell good" role="cell"><b>Good fit</b>Clear work and clear specs: a safe place to learn and grow.</span><span class="cell risk" role="cell"><b>Risk</b>Wide, costly decisions made without the needed experience. Escalate.</span></div>
-      </div>
-
-      <ol class="tiers">
-        <li><span class="tier-k">Tier 1</span><div><strong>Technical leadership: CTO + Deputy CTO</strong><span>Two partners who check each other and cover for each other. They own the hard company problems: architecture, security and data isolation, environments and credentials, the release process, and the delivery forecast.</span></div></li>
-        <li><span class="tier-k">Tier 2</span><div><strong>Product developers: one owner per area</strong><span>Each owns the design of one product area, reviews every change in it, writes clear specs, and mentors a Tier 3 partner.</span></div></li>
-        <li><span class="tier-k">Tier 3</span><div><strong>Support developers</strong><span>Turn clear specs into working code: known bugs, routine features, tests. The entry point for new people, and a path up to Tier 2.</span></div></li>
-        <li class="agent"><span class="tier-k">Agents</span><div><strong>The AI lane</strong><span>Fast on soft problems: research, pattern code, tests, draft PRs. They write options for hard problems but never decide one, and never merge. A person reviews every change.</span></div></li>
-      </ol>
-
-      <div class="rules">
-        <div><h4>Work in pairs</h4><p>No one owns work alone. CTO with Deputy, each area owner with a Tier 3 partner. When someone has a bad week, velocity holds.</p></div>
-        <div><h4>Stay in your tier</h4><p>Escalate what is too hard, hand down what is too routine. Switching tiers wastes expert time and drops attention to detail.</p></div>
-        <div><h4>Escalation is normal</h4><p>Crossing areas, touching sign-in, customer data, payments or migrations: it goes up. That is how hard problems find their owner.</p></div>
-      </div>
-
-      <ol class="stages">
-        <li><span>Stage 1</span><strong>Foundation</strong>Name the CTO and Deputy. Architecture rules, security rules, release path, backlog and estimates.</li>
-        <li><span>Stage 2</span><strong>Ownership</strong>One owner per product area, paired with Tier 3, with a runbook for every service.</li>
-        <li><span>Stage 3</span><strong>Capacity</strong>Add pairs and agents only when owners have time to spec and review. Volume is safe only on top of stages 1 and 2.</li>
-      </ol>
-      <p class="team-foot">As your fractional CTO, I fill the Tier 1 seat from day one, then hire or promote into it so the structure stands without me. <a href="mailto:michael@taylordigitalservices.llc?subject=Engineering%20team%20guide">Ask for the full 14-page guide &rarr;</a></p>
-    </div>
-
-    <div class="cto-detail">
-      <div class="reveal">
-        <h4>How I work with you</h4>
-        <ul class="dash">
-          <li><strong>Founders and executives:</strong> a thinking partner and a straight answer, with technical trade-offs translated into business terms</li>
-          <li><strong>Your existing team:</strong> I lead from inside it, mentor rather than replace, and make sure the credit lands with them</li>
-          <li><strong>Cadence:</strong> a regular leadership sync, written decisions and status rather than meetings for their own sake, and an open line when something is urgent</li>
-        </ul>
-      </div>
-      <div class="reveal">
-        <h4>What success looks like</h4>
-        <ul class="arrow">
-          <li>Leadership knows where the technology is going, and why</li>
-          <li>The team ships AI-first, and owns the way it does it</li>
-          <li>Security and architecture risk is visible and shrinking</li>
-          <li>The seat is ready to hand to a permanent leader, without a cliff</li>
-        </ul>
-      </div>
-    </div>
-    <p class="basis-line reveal">Drawn from serving as a CTO who led an AI-first engineering transformation, from co-founding a company, and from years of mentoring engineers and hardening production systems.</p>
-  </div>
-</section>
-
-<section id="process" aria-labelledby="process-title">
-  <div class="wrap">
-    <p class="kicker"><span>05</span>How we work</p>
-    <h2 id="process-title" class="reveal">AI-first delivery, senior judgment at every gate.</h2>
-    <p class="intro reveal">AI agents accelerate the work. Experienced engineering decides what gets built, how it is secured, and when it is ready.</p>
-
-    <div class="pipe reveal" data-pipe>
-      <div class="pipe-track" aria-hidden="true"><i class="pipe-fill"></i></div>
-      <ol class="pipe-steps">
-        <li class="pstep">
-          <button type="button" class="pstep-head"><span class="node" aria-hidden="true"></span><span class="pn">01</span>Understand</button>
-          <p>Your workflows, constraints, compliance, budget, and the failure you cannot afford.</p>
-          <code class="gate">gate → constraints known</code>
-        </li>
-        <li class="pstep">
-          <button type="button" class="pstep-head"><span class="node" aria-hidden="true"></span><span class="pn">02</span>Architect</button>
-          <p>A design and delivery model you can reason about, with infrastructure as code and security built in.</p>
-          <code class="gate">gate → design reviewed</code>
-        </li>
-        <li class="pstep">
-          <button type="button" class="pstep-head"><span class="node" aria-hidden="true"></span><span class="pn">03</span>Build AI-first</button>
-          <p>Agent pipelines implement and test, under human review and security gates.</p>
-          <code class="gate">gate → implemented + tested</code>
-        </li>
-        <li class="pstep">
-          <button type="button" class="pstep-head"><span class="node" aria-hidden="true"></span><span class="pn">04</span>Harden &amp; hand off</button>
-          <p>Review, documentation, and enablement, so your team owns the system and the pipeline after we leave.</p>
-          <code class="gate">gate → yours to own</code>
-        </li>
-      </ol>
-      <button type="button" class="pipe-toggle" hidden>Pause</button>
-    </div>
-  </div>
-</section>
-
-<section id="proven" aria-labelledby="proven-title">
-  <div class="wrap">
-    <p class="kicker"><span>06</span>Track record</p>
-    <h2 id="proven-title" class="reveal">Experience behind the practice.</h2>
-    <ul class="proof reveal" aria-label="Selected clients and work">
-      <li><strong>Social Security Administration</strong><span>Federal case processing, via Leidos</span></li>
-      <li><strong>ADP</strong><span>Fintech mobile banking</span></li>
-      <li><strong>World Bank-adopted registry</strong><span>Blockchain carbon registry architecture</span></li>
-      <li><strong>Allegiant Airlines</strong><span>Resort booking workflow</span></li>
-      <li><strong>Polae</strong><span>AWS infrastructure, ML job queue</span></li>
-      <li><strong>DIG Protocol</strong><span>Rust decentralized CDN</span></li>
-    </ul>
-
-    <div class="who reveal">
-      <h3>Who you'll work with</h3>
-      <p>Engagements are led by Michael Taylor: a CTO and co-founder with twenty-one years of hands-on engineering, who led an AI-first engineering transformation and has spent his career mentoring the engineers around him. You work directly with the principal, not a handoff to a junior team.</p>
-      <a href="https://michaeltaylor.dev">Full background at michaeltaylor.dev <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
-
-<section id="work" aria-labelledby="work-title">
-  <div class="wrap">
-    <p class="kicker"><span>07</span>Selected work</p>
-    <h2 id="work-title" class="reveal">Three builds, and what came of them.</h2>
-    <div class="work three">
-      <article class="wcard reveal"><p class="tag">Architecture</p><h3>A climate registry the World Bank adopted</h3><p><b>The problem:</b> carbon-credit data scattered across registries that did not trust each other. <b>The work:</b> lead architect of the Climate Action Data Trust, a shared registry with verifiable, auditable records. <b>The result:</b> adopted by the World Bank.</p></article>
-      <article class="wcard reveal"><p class="tag">Infrastructure</p><h3>A GPU cloud from nothing to $1M+ in year one</h3><p><b>The problem:</b> AI and ML teams needed affordable GPU capacity. <b>The work:</b> co-founded the company, deployed about $2M of NVIDIA hardware (940+ GPUs), and built and staffed a Tier 2 data center. <b>The result:</b> more than $1M in revenue in the first operating year.</p></article>
-      <article class="wcard reveal"><p class="tag">AI-first delivery</p><h3>AI agents that build under proof</h3><p><b>The problem:</b> fast AI-written code drifts from what it is supposed to do. <b>The work:</b> a research system where every requirement is written first and AI agents build to it, checked by thousands of tests. <b>The result:</b> 985 requirements proved by passing tests, and the method now carries over to client work. <a class="more" href="https://noesisproject.ai/research/knowledge-graph.html">Read the method <span aria-hidden="true">&rarr;</span></a></p></article>
-    </div>
-  </div>
-</section>
-
-<section id="portfolio" aria-labelledby="portfolio-title">
-  <div class="wrap">
-    <p class="kicker"><span>08</span>Portfolio</p>
-    <h2 id="portfolio-title" class="reveal">Live products I designed and built.</h2>
-    <p class="intro reveal">Every one of these is running in public right now. Click through and use them.</p>
-    <div class="work three">
-      <article class="wcard reveal pcard"><a class="shot" href="https://noesisproject.ai" target="_blank" rel="noopener"><img src="img/portfolio/noesis.jpg" alt="Noesis Project home page" width="800" height="400" loading="lazy"></a><p class="tag">AI research</p><h3><a href="https://noesisproject.ai" target="_blank" rel="noopener">Noesis Project</a></h3><p>A research program building an artificial mind from one knowledge graph of human research, with every claim traced to its published source and every requirement proved by tests.</p><p class="fit"><span>Live</span><a href="https://noesisproject.ai" target="_blank" rel="noopener">noesisproject.ai <span aria-hidden="true">&rarr;</span></a></p></article>
-      <article class="wcard reveal pcard"><a class="shot" href="https://dig.net" target="_blank" rel="noopener"><img src="img/portfolio/dig.jpg" alt="DIG Network home page" width="800" height="400" loading="lazy"></a><p class="tag">Decentralized infrastructure</p><h3><a href="https://dig.net" target="_blank" rel="noopener">DIG Network</a></h3><p>Deploy a frontend, dapp, or NFT collection to a network no host can read, change, or take down. A Rust Layer 2 content network on Chia, with its own <a href="https://explore.dig.net" target="_blank" rel="noopener">dapp store</a>, <a href="https://status.dig.net" target="_blank" rel="noopener">live status</a>, and docs.</p><p class="fit"><span>Live</span><a href="https://dig.net" target="_blank" rel="noopener">dig.net <span aria-hidden="true">&rarr;</span></a></p></article>
-      <article class="wcard reveal pcard"><a class="shot" href="https://cxch.app" target="_blank" rel="noopener"><img src="img/portfolio/cxch.jpg" alt="cMojo wrapped XCH app" width="800" height="400" loading="lazy"></a><p class="tag">DeFi</p><h3><a href="https://cxch.app" target="_blank" rel="noopener">cMojo: wrapped XCH</a></h3><p>Wrap XCH into a 1:1-backed CAT2 token with the XCH embedded inside the coin, and melt it back anytime. Permissionless and consensus-enforced.</p><p class="fit"><span>Live</span><a href="https://cxch.app" target="_blank" rel="noopener">cxch.app <span aria-hidden="true">&rarr;</span></a></p></article>
-      <article class="wcard reveal pcard"><a class="shot" href="https://ghostcoins.app" target="_blank" rel="noopener"><img src="img/portfolio/ghostcoins.jpg" alt="GhostCoins private wallet app" width="800" height="400" loading="lazy"></a><p class="tag">Privacy</p><h3><a href="https://ghostcoins.app" target="_blank" rel="noopener">GhostCoins</a></h3><p>A private XCH wallet: hold a Ghost Balance and send it with the amount and recipient hidden. Zero-knowledge and non-custodial.</p><p class="fit"><span>Live</span><a href="https://ghostcoins.app" target="_blank" rel="noopener">ghostcoins.app <span aria-hidden="true">&rarr;</span></a></p></article>
-      <article class="wcard reveal pcard"><a class="shot" href="https://xchannuity.app" target="_blank" rel="noopener"><img src="img/portfolio/xchannuity.jpg" alt="XCH Annuity app" width="800" height="400" loading="lazy"></a><p class="tag">DeFi</p><h3><a href="https://xchannuity.app" target="_blank" rel="noopener">XCH Annuity</a></h3><p>Transferable, tradable streamed annuities on Chia. Stream a stablecoin to a beneficiary over a fixed term; they claim what has accrued anytime.</p><p class="fit"><span>Live</span><a href="https://xchannuity.app" target="_blank" rel="noopener">xchannuity.app <span aria-hidden="true">&rarr;</span></a></p></article>
-      <article class="wcard reveal pcard"><a class="shot" href="https://xchtip.app" target="_blank" rel="noopener"><img src="img/portfolio/xchtip.jpg" alt="xchtip.app tip button builder" width="800" height="400" loading="lazy"></a><p class="tag">Developer tools</p><h3><a href="https://xchtip.app" target="_blank" rel="noopener">xchtip.app</a></h3><p>Build an embeddable tip button for any site, paid in XCH or any CAT token, in a few clicks.</p><p class="fit"><span>Live</span><a href="https://xchtip.app" target="_blank" rel="noopener">xchtip.app <span aria-hidden="true">&rarr;</span></a></p></article>
+    <h2 id="deeper-title" class="reveal">Go deeper, if you want to.</h2>
+    <p class="intro reveal">Everything above is the short version. Each page below goes one level further.</p>
+    <div class="levels reveal">
+      <a class="lv" href="leadership.html"><span class="lvl lvl2">Level 2</span><strong>Leadership</strong><span>How I lead, the engineering-team model, and the first 90 days.</span><em>5-minute read &rarr;</em></a>
+      <a class="lv" href="work.html"><span class="lvl lvl2">Level 2</span><strong>Work</strong><span>Case studies, live products, and clients.</span><em>3-minute read &rarr;</em></a>
+      <a class="lv" href="services.html"><span class="lvl lvl2">Level 2</span><strong>Services</strong><span>Practices, engagement models, and prices.</span><em>4-minute read &rarr;</em></a>
+      <a class="lv" href="method.html"><span class="lvl lvl3">Level 3</span><strong>Method</strong><span>The AI-first engineering method in technical detail.</span><em>For engineers &rarr;</em></a>
     </div>
   </div>
 </section>
 
 <section id="playbook" aria-labelledby="playbook-title">
   <div class="wrap">
-    <p class="kicker"><span>09</span>Free guide</p>
+    <p class="kicker">Free guide</p>
     <h2 id="playbook-title" class="reveal">The AI-First Engineering Playbook</h2>
     <p class="intro reveal">Seven rules for shipping software with AI agents without losing control of it. A 5-minute read, with a 4-week starting plan.</p>
     <div class="ctas"><a class="btn primary" href="playbook.pdf" target="_blank" rel="noopener">Download the playbook (PDF) <span aria-hidden="true">&rarr;</span></a></div>
