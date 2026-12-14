@@ -355,3 +355,7 @@ footer a{color:var(--muted)}
   .arc-tabs [role=tab][aria-selected=true]{outline:2px solid Highlight}
   .rbar{background:GrayText}
 }
+.work.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.work.three{grid-template-columns:1fr}}
+.wcard .price{font-family:var(--mono);font-size:13.5px!important;letter-spacing:.02em;color:var(--text)!important;border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
+.wcard p b{color:var(--text);font-weight:600}
