@@ -361,3 +361,7 @@ footer a{color:var(--muted)}
 .wcard p b{color:var(--text);font-weight:600}
 .wcard h3 a{color:var(--text);text-decoration:none}.wcard h3 a:hover{color:var(--accent)}
 .wcard .fit a{font-family:var(--mono);font-size:13px}
+.pcard{padding-top:0;overflow:hidden}
+.pcard .shot{display:block;margin:0 -28px 8px;border-bottom:1px solid var(--line,rgba(255,255,255,.1));overflow:hidden;aspect-ratio:2/1}
+.pcard .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s ease}
+.pcard .shot:hover img{transform:scale(1.03)}
